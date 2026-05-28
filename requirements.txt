@@ -6,7 +6,7 @@ numpy==1.26.4
 pandas>=2.0.0
 
 # Hugging Face Ecosystem
-transformers==4.41.0
+transformers==5.0.0rc3
 torch>=2.0.0
 datasets>=2.14.0
 sentencepiece>=0.1.99
